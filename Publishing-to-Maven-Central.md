@@ -49,8 +49,12 @@
 5. Tag the release with the same version: `git tag [version]`.
 6. Push: `git push --set-upstream origin publish/[version]`
 7. Create a PR to merge the branch to `master`.
-8. Verify the snapshot: https://oss.sonatype.org/#nexus-search;quick~TheThingsNetwork
-9. 🎉
+8. Go to: https://oss.sonatype.org/#stagingRepositories
+9. On the right search for `thethingsnetwork`
+10. Select the result.
+11. On the toolbar select `Close`.
+12. Verify the release at: https://oss.sonatype.org/#nexus-search;quick~TheThingsNetwork
+13. 🎉
 
 ## Notes
 
