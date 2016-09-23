@@ -52,7 +52,7 @@
 8. Go to: https://oss.sonatype.org/#stagingRepositories
 9. On the right search for `thethingsnetwork`
 10. Select the result.
-11. On the toolbar select `Close`.
+11. On the toolbar select `Close` and then `Release`.
 12. Verify the release at: https://oss.sonatype.org/#nexus-search;quick~TheThingsNetwork
 13. 🎉
 
