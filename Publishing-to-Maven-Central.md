@@ -42,7 +42,7 @@
 
 ## Release
 
-1. Checkout a new `publish/[version]` branch: `git checkout -b publish/[version]`.
+1. Unless you are already on a different branch then the secured `master`, checkout a new `publish/[version]` branch: `git checkout -b publish/[version]`.
 2. Bump the `<version>[version]</version>` in `pom.xml`.
 3. Run: `mvn clean package deploy`.
 4. Add and commit all changes: `git add . && git commit -am "[version]"`.
@@ -52,7 +52,7 @@
 8. Go to: https://oss.sonatype.org/#stagingRepositories
 9. On the right search for `thethingsnetwork`
 10. Select the result.
-11. On the toolbar select `Close` and then `Release`.
+11. On the toolbar select `Close` and once that has processed `Release`.
 12. Verify the release at: https://oss.sonatype.org/#nexus-search;quick~TheThingsNetwork
 13. 🎉
 
