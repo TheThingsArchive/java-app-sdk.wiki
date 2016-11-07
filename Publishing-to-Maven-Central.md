@@ -42,19 +42,30 @@
 
 ## Release
 
+If there are changes to commit or the version in `pom.xml` yet has to be bumped.
+
 1. Unless you are already on a different branch then the secured `master`, checkout a new `publish/[version]` branch: `git checkout -b publish/[version]`.
 2. Bump the `<version>[version]</version>` in `pom.xml`.
-3. Run: `mvn clean package deploy`.
-4. Add and commit all changes: `git add . && git commit -am "[version]"`.
-5. Tag the release with the same version: `git tag [version]`.
-6. Push: `git push --set-upstream origin publish/[version]`
-7. Create a PR to merge the branch to `master`.
-8. Go to: https://oss.sonatype.org/#stagingRepositories
-9. On the right search for `thethingsnetwork`
-10. Select the result.
-11. On the toolbar select `Close` and once that has processed `Release`.
-12. Verify the release at: https://oss.sonatype.org/#nexus-search;quick~TheThingsNetwork
-13. 🎉
+3. Add and commit all changes: `git add . && git commit -am "[version]"`.
+4. Tag the release with the same version: `git tag [version]`.
+5. Push: `git push --set-upstream origin publish/[version]`
+6. Create a PR to merge the branch to `master`.
+
+Else:
+
+1. Create a [tag and/or release](https://github.com/TheThingsNetwork/java-app-lib/releases) with the same version as in `pom.xml`.
+
+Then:
+
+1. Run: `mvn clean package deploy`.
+2. Go to: https://oss.sonatype.org/#stagingRepositories
+3. On the right search for `thethingsnetwork`
+4. Wait for `orgthethingsnetwork-1200` to appear.
+5. Select the result and select `Close` from the menu above it.
+6. Refresh until you see it has been processed.
+7. Select the result and select `Release` from the menu above it (Automatically drop indeed).
+8. Verify the release at: https://oss.sonatype.org/#nexus-search;quick~TheThingsNetwork
+9. Tweet about it! 🎉
 
 ## Notes
 
