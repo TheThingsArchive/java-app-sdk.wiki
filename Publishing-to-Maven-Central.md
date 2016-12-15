@@ -57,10 +57,10 @@ Else:
 
 Then:
 
-1. Run: `mvn clean package deploy`.
+1. Run: `mvn clean package deploy` (or `mvn deploy` if you already ran `mvn clean package install` earlier)
 2. Go to: https://oss.sonatype.org/#stagingRepositories
 3. On the right search for `thethingsnetwork`
-4. Wait for `orgthethingsnetwork-1200` to appear.
+4. Wait for `orgthethingsnetwork` to appear.
 5. Select the result and select `Close` from the menu above it.
 6. Refresh until you see it has been processed.
 7. Select the result and select `Release` from the menu above it (Automatically drop indeed).
