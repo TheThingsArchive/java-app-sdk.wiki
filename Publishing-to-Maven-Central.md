@@ -41,7 +41,6 @@
 5. In the above file set the `gpg.passphrase` with ours.
 
 ## Release
-### Manually 
 
 If there are changes to commit or the version in `pom.xml` yet has to be bumped.
 
@@ -57,6 +56,9 @@ Else:
 1. Create a [tag and/or release](https://github.com/TheThingsNetwork/java-app-lib/releases) with the same version as in `pom.xml`.
 
 Then:
+### Manual release
+
+Follow this part if you want to build and release this project on your own computer.
 
 1. Run: `mvn clean package deploy` (or `mvn deploy` if you already ran `mvn clean package install` earlier)
 2. Go to: https://oss.sonatype.org/#stagingRepositories
@@ -67,6 +69,14 @@ Then:
 7. Select the result and select `Release` from the menu above it (Automatically drop indeed).
 8. Verify the release at: https://oss.sonatype.org/#nexus-search;quick~TheThingsNetwork
 9. Tweet about it! 🎉
+
+### Release using Travis-CI
+
+This is the easiest way to release this project!
+
+Each time a commit will occur on the master branch, a Travis build will trigger an automatic deployment of all artifacts referenced in the main `pom.xml`.
+
+If the build is successful, you can just fall back to step 2 of the manual release, except than the artifact will already be close and checked: ready for release !
 
 ## Notes
 
