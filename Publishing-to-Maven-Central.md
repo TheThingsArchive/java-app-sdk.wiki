@@ -41,6 +41,7 @@
 5. In the above file set the `gpg.passphrase` with ours.
 
 ## Release
+### Manually 
 
 If there are changes to commit or the version in `pom.xml` yet has to be bumped.
 
@@ -71,3 +72,5 @@ Then:
 
 * This kind off follows https://dzone.com/articles/publish-your-artifacts-to-maven-central
 * Our JIRA ticket: https://issues.sonatype.org/browse/OSSRH-25140
+
+
